@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade">
+	<name>mod_kodoutra_timer</name>
+	<author>Оприск Руслан</author>
+	<creationDate>2026-11</creationDate>
+	<copyright>(C) 2026 Оприск Руслан</copyright>
+	<license>GNU General Public License version 2 or later</license>
+	<version>1.0.1</version>
+	<description>MOD_KODOUTRA_TIMER_XML_DESCRIPTION</description>
+	<namespace path="src">Kodoutra\Module\Timer</namespace>
+	<files>
+		<folder module="mod_kodoutra_timer">services</folder>
+		<folder>language</folder>
+		<folder>src</folder>
+		<folder>tmpl</folder>
+	</files>
+	<media destination="mod_kodoutra_timer" folder="media">
+		<folder>js</folder>
+	</media>
+	<config>
+		<fields name="params">
+			<fieldset name="basic">
+				<field
+					name="label"
+					type="text"
+					label="MOD_KODOUTRA_TIMER_FIELD_LABEL"
+					default="До старта"
+					filter="string"
+				/>
+				<field
+					name="done_text"
+					type="text"
+					label="MOD_KODOUTRA_TIMER_FIELD_DONE"
+					default="Хакатон начался. Удачи командам!"
+					filter="string"
+				/>
+			</fieldset>
+			<fieldset name="advanced">
+				<field
+					name="layout"
+					type="modulelayout"
+					label="JFIELD_ALT_LAYOUT_LABEL"
+					class="form-select"
+					validate="moduleLayout"
+				/>
+				<field
+					name="moduleclass_sfx"
+					type="textarea"
+					label="COM_MODULES_FIELD_MODULECLASS_SFX_LABEL"
+					rows="3"
+					validate="CssIdentifier"
+				/>
+			</fieldset>
+		</fields>
+	</config>
+</extension>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="package" method="upgrade">
+	<name>Код до утра</name>
+	<packagename>kodoutra</packagename>
+	<author>Оприск Руслан</author>
+	<creationDate>2026-11</creationDate>
+	<copyright>(C) 2026 Оприск Руслан</copyright>
+	<license>GNU General Public License version 2 or later</license>
+	<version>1.0.1</version>
+	<description>Лендинг онлайн-хакатона «Код до утра»: шаблон, регистрация команд и таймер до старта.</description>
+	<files folder="packages">
+		<file type="component" id="com_kodoutra">com_kodoutra.zip</file>
+		<file type="module" id="mod_kodoutra_register" client="site">mod_kodoutra_register.zip</file>
+		<file type="module" id="mod_kodoutra_timer" client="site">mod_kodoutra_timer.zip</file>
+		<file type="template" id="kodoutra" client="site">tpl_kodoutra.zip</file>
+	</files>
+</extension>

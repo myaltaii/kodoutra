@@ -1,0 +1,16 @@
+# Расписание резервного копирования: каждую ночь около 03:30.
+# Куда: /etc/systemd/system/kodoutra-backup.timer
+# Включить: sudo systemctl enable --now kodoutra-backup.timer
+# Проверить: systemctl list-timers kodoutra-backup.timer
+
+[Unit]
+Description=Kod do utra: daily backup
+
+[Timer]
+OnCalendar=*-*-* 03:30:00
+RandomizedDelaySec=15m
+# Если сервер был выключен в 03:30, копия сделается сразу после включения
+Persistent=true
+
+[Install]
+WantedBy=timers.target

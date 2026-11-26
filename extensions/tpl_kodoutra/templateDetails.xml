@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="template" client="site" method="upgrade">
+	<name>kodoutra</name>
+	<author>Оприск Руслан</author>
+	<creationDate>2026-11</creationDate>
+	<copyright>(C) 2026 Оприск Руслан</copyright>
+	<license>GNU General Public License version 2 or later</license>
+	<version>1.0.1</version>
+	<description>TPL_KODOUTRA_XML_DESCRIPTION</description>
+	<files>
+		<filename>index.php</filename>
+		<filename>templateDetails.xml</filename>
+		<folder>html</folder>
+		<folder>language</folder>
+	</files>
+	<media destination="templates/site/kodoutra" folder="media">
+		<folder>css</folder>
+		<folder>images</folder>
+		<folder>js</folder>
+	</media>
+	<positions>
+		<position>menu</position>
+		<position>timer</position>
+		<position>register</position>
+		<position>footer</position>
+	</positions>
+	<config>
+		<fields name="params">
+			<fieldset name="advanced">
+				<field
+					name="contact_email"
+					type="email"
+					label="TPL_KODOUTRA_FIELD_EMAIL"
+					filter="string"
+					validate="email"
+				/>
+				<field
+					name="contact_telegram"
+					type="text"
+					label="TPL_KODOUTRA_FIELD_TELEGRAM"
+					hint="@username"
+					filter="string"
+				/>
+				<field
+					name="contact_note"
+					type="text"
+					label="TPL_KODOUTRA_FIELD_NOTE"
+					default="Отвечаем на вопросы о хакатоне в течение дня."
+					filter="string"
+				/>
+			</fieldset>
+		</fields>
+	</config>
+</extension>

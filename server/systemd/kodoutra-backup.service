@@ -1,0 +1,15 @@
+# Резервная копия боевого сайта.
+# Куда: /etc/systemd/system/kodoutra-backup.service
+# Ручной запуск: sudo systemctl start kodoutra-backup.service
+# Журнал:        journalctl -u kodoutra-backup.service
+
+[Unit]
+Description=Kod do utra: backup of files and database
+After=mariadb.service
+Wants=mariadb.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/kodoutra-backup.sh kodoutra
+Nice=10
+IOSchedulingClass=idle

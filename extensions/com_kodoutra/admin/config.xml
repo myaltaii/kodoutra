@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+	<fieldset name="registration" label="COM_KODOUTRA_FIELDSET_REGISTRATION">
+		<!-- Время хранится в UTC, а в админке показывается в часовом поясе пользователя.
+		     По умолчанию: 27.03.2027 17:00 UTC = 20:00 по Москве. -->
+		<field
+			name="start_at"
+			type="calendar"
+			label="COM_KODOUTRA_FIELD_START_AT"
+			description="COM_KODOUTRA_FIELD_START_AT_DESC"
+			default="2027-03-27 17:00:00"
+			showtime="true"
+			translateformat="true"
+			filter="user_utc"
+		/>
+		<field
+			name="min_members"
+			type="number"
+			label="COM_KODOUTRA_FIELD_MIN_MEMBERS"
+			default="2"
+			min="1"
+			max="20"
+			filter="integer"
+		/>
+		<field
+			name="max_members"
+			type="number"
+			label="COM_KODOUTRA_FIELD_MAX_MEMBERS"
+			description="COM_KODOUTRA_FIELD_MAX_MEMBERS_DESC"
+			default="4"
+			min="1"
+			max="20"
+			filter="integer"
+		/>
+	</fieldset>
+	<fieldset name="permissions" label="JCONFIG_PERMISSIONS_LABEL" description="JCONFIG_PERMISSIONS_DESC">
+		<field
+			name="rules"
+			type="rules"
+			label="JCONFIG_PERMISSIONS_LABEL"
+			filter="rules"
+			validate="rules"
+			component="com_kodoutra"
+			section="component"
+		/>
+	</fieldset>
+</config>

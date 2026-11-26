@@ -1,0 +1,7 @@
+# Все текстовые файлы храним с переводом строки LF:
+# bash-скрипты и конфиги с CRLF (Windows) ломаются на Linux-сервере.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.zip binary

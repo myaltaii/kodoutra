@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" method="upgrade">
+	<name>com_kodoutra</name>
+	<author>Оприск Руслан</author>
+	<creationDate>2026-11</creationDate>
+	<copyright>(C) 2026 Оприск Руслан</copyright>
+	<license>GNU General Public License version 2 or later</license>
+	<version>1.0.1</version>
+	<description>COM_KODOUTRA_XML_DESCRIPTION</description>
+	<namespace path="src">Kodoutra\Component\Kodoutra</namespace>
+
+	<install>
+		<sql>
+			<file driver="mysql" charset="utf8">sql/install.mysql.utf8.sql</file>
+		</sql>
+	</install>
+	<uninstall>
+		<sql>
+			<file driver="mysql" charset="utf8">sql/uninstall.mysql.utf8.sql</file>
+		</sql>
+	</uninstall>
+	<update>
+		<schemas>
+			<schemapath type="mysql">sql/updates/mysql</schemapath>
+		</schemas>
+	</update>
+
+	<files folder="site">
+		<folder>language</folder>
+		<folder>src</folder>
+	</files>
+
+	<administration>
+		<menu img="class:users">COM_KODOUTRA</menu>
+		<files folder="admin">
+			<filename>access.xml</filename>
+			<filename>config.xml</filename>
+			<folder>language</folder>
+			<folder>services</folder>
+			<folder>sql</folder>
+			<folder>src</folder>
+			<folder>tmpl</folder>
+		</files>
+	</administration>
+</extension>
